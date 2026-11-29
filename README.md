@@ -1,6 +1,6 @@
 # KaamLekha — Round 2 prototype
 
-Voice-first digital job cards for independent Indian electricians, plumbers and appliance repair workers. Theme: Livelihoods and small business. The prototype supports Hindi/Hinglish and Indian English. It does not process payments, verify identities, or use a cloud database. Gujarati speech output is deferred to future work.
+Voice-first digital job cards for independent Indian electricians, plumbers and appliance repair workers. Theme: Livelihoods and small business. The prototype supports Hindi/Hinglish and Indian English. It does not process payments, verify identities, or use a cloud database.
 
 ## Start
 
