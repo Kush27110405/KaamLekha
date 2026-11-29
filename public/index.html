@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="KaamLekha — voice-first job cards for independent service workers.">
+  <title>KaamLekha | Speak. Agree. Work.</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="brand-icon" aria-hidden="true">क</span><div><strong>KaamLekha</strong><small>कामलेखा · Digital job cards</small></div></div><span class="badge">Round 2 prototype</span></header>
+<main>
+  <section class="hero"><p class="eyebrow">VOICE-FIRST FOR SERVICE WORKERS</p><h1>Speak. Agree. Work.</h1><p>बोलिए। सहमति लीजिए। काम कीजिए।</p><div class="nav"><button id="goHome" class="nav-btn active" aria-current="page">Job workspace</button><button id="goHistory" class="nav-btn">Job history <span id="count">0</span></button></div></section>
+  <section id="workspace">
+    <div class="grid">
+      <article class="panel voice-panel">
+        <div class="panel-head"><div><p class="eyebrow">YOUR VOICE WORKSPACE</p><h2 id="heading">Start a new job</h2></div><label class="language">Speech language<select id="language"><option value="hi">हिन्दी / Hinglish</option><option value="en">English (India)</option></select></label></div>
+        <div class="phase"><span id="phaseLabel" class="badge">Ready</span><strong id="roleLabel">Worker · काम करने वाले</strong></div>
+        <div class="message" role="status" aria-live="polite" id="response"></div>
+        <div class="mic-area"><button id="mic" class="mic" aria-label="Start microphone" disabled><svg aria-hidden="true" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8" stroke-linecap="round"/></svg><span id="micLabel">Tap to speak</span></button><p id="micState" aria-live="polite">Allow the voice-processing test below to begin.</p><p class="muted">Tap to start, speak, then tap again to finish. · बोलिए, फिर पूरा होने पर दोबारा दबाएँ।</p><div class="actions"><button id="stop" class="secondary" disabled>Finish &amp; use speech</button><button id="cancelCapture" class="secondary" disabled>Cancel capture</button><button id="replay" class="secondary">Read back aloud</button><button id="silence" class="secondary" disabled>Stop speech</button></div></div>
+        <label class="consent"><input type="checkbox" id="consent"><span>Allow voice input. My browser's speech service may process audio online. Use fictional information for this prototype.</span></label>
+        <div class="transcript"><small>LAST HEARD / सुना गया</small><p id="transcript" aria-live="polite">No speech yet</p></div>
+        <div class="examples"><small>TRY SAYING / बोलकर देखिए</small><p id="example"></p></div>
+        <details class="manual"><summary>Type a command instead (accessibility fallback)</summary><form id="typed"><label for="typedText">Command</label><div class="row"><input id="typedText" maxlength="500" placeholder="e.g. Start a new job" autocomplete="off"><button id="send" type="submit" class="primary">Send</button></div></form></details>
+        <button id="newJob" class="secondary" hidden>New job workspace</button>
+      </article>
+      <article class="panel card-panel">
+        <p class="eyebrow">DIGITAL JOB CARD</p><h2>Job details</h2><div id="cardBody"></div>
+        <div id="approvalNote" class="note">Worker review and customer approval are separate. Pending charges do not change an agreed job.</div>
+        <div class="actions"><button id="download" class="primary" disabled>Download summary</button><button id="print" class="secondary" disabled>Print / save PDF</button></div>
+      </article>
+    </div>
+  </section>
+  <section id="history" class="panel" hidden><div class="panel-head"><div><p class="eyebrow">SAVED ON THIS DEVICE</p><h2>Completed jobs</h2></div><button id="historyBack" class="secondary">Back to workspace</button></div><div id="historyList"></div><p class="note">No cloud account or payment processing. Clearing this browser's site data removes its local job cards.</p></section>
+  <footer>KaamLekha · Voice-first India · Prototype only. Customer approval records a self-declared acknowledgement, not a verified identity, signature or payment. Hindi/Hinglish and English; Gujarati voice output is a future improvement.</footer>
+</main>
+<script type="module" src="/app.mjs"></script>
+</body></html>
